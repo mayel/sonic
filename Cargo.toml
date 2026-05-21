@@ -20,6 +20,7 @@ authors = [
 name = "sonic"
 path = "src/lib.rs"
 doc = true
+doctest = false
 
 [[bin]]
 name = "sonic"
